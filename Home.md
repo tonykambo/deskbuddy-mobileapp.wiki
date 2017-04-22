@@ -1,4 +1,4 @@
-#Overview
+# Overview
 When I'm not going to be at work due to either being at a customer site or working from home I'd like to leave some indicator at my desk to let my colleagues know it will be free for them to use for the day. This will avoid the awkwardness of me arriving to find someone sitting there and politely (silently) waiting for them to move.
 
 The Desk Buddy is an ESP8266 based device with two LEDs (Red and Green) and an 4-line LCD that will be permanently sit at my desk. A connected app will allow me to remotely set Desk Buddy to light up Green when my desk is free for people to use or Red when I plan on coming into work. The LCD will display an associated text message when the status is changed to help those not familiar with this scheme.
